@@ -1,0 +1,11 @@
+{
+  "name": "Reelia AI",
+  "short_name": "Reelia",
+  "description": "Vídeos publicitarios automáticos con IA para pequeños negocios.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06060b",
+  "theme_color": "#06060b",
+  "lang": "es",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

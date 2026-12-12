@@ -12,3 +12,7 @@ Editor de vídeo automático con IA para pequeños negocios (Reels publicitarios
 - Sin código duplicado: buscar antes de crear.
 - Tareas rutinarias → modelo económico (Haiku/Sonnet); arquitectura y edición creativa → Opus.
 - Contexto alto → /compact conservando decisiones.
+
+## Comandos
+- `npm run dev` (con `GEMINI_API_KEY` en `.env`), `npm test`, `npm run build`.
+- Prueba completa en Chrome: `node scripts/e2e.mjs <carpeta-material> <salida> [--mock-ai]` con el servidor de desarrollo arrancado.
